@@ -84,7 +84,3 @@ Dieses Projekt ist lizenziert unter der GNU General Public License v3.0 - siehe 
 ## Autor
 
 **Michael Karbacher**
-
----
-
-*Viel Erfolg bei deiner Marathon-Vorbereitung! 🎯*
